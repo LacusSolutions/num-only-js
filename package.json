@@ -29,11 +29,11 @@
   "main": "build/index.cjs",
   "types": "build/index.d.ts",
   "scripts": {
-    "prepare": "bun x husky",
+    "prepare": "husky",
     "commit": "commit",
     "build": "rollup --config",
     "type-check": "tsc --noEmit",
-    "lint": "eslint --fix src/ test/ eslint.config.mjs rollup.config.mjs",
+    "lint": "eslint src/ test/ eslint.config.mjs rollup.config.mjs",
     "test": "bun test --coverage --coverage-reporter=lcov --coverage-dir=test/__coverage__",
     "test:ci": "bun test"
   },
