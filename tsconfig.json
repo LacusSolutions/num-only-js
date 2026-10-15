@@ -1,5 +1,6 @@
 {
   "compilerOptions": {
+    "ignoreDeprecations": "6.0",
     "rootDir": ".",
     "baseUrl": ".",
     "paths": {},
@@ -16,7 +17,9 @@
     "resolveJsonModule": true,
     "removeComments": false,
     "skipLibCheck": true,
-    "types": ["bun"]
+    "types": [
+      "bun"
+    ]
   },
   "include": [
     "src/",
