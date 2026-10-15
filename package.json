@@ -26,6 +26,11 @@
     "url": "https://github.com/LacusSolutions/num-only-js/issues"
   },
   "homepage": "https://github.com/LacusSolutions/num-only-js#readme",
+  "publishConfig": {
+    "provenance": true,
+    "access": "public",
+    "tag": "latest"
+  },
   "main": "build/index.cjs",
   "types": "build/index.d.ts",
   "scripts": {

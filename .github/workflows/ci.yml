@@ -99,4 +99,4 @@ jobs:
       - run: bun install --frozen-lockfile
       - run: bun run build
 
-      - run: npm publish --dry-run --provenance --access public
+      - run: npm publish --dry-run

@@ -57,4 +57,4 @@ jobs:
 
           npm version --no-git-tag-version "$VERSION"
 
-      - run: npm publish --provenance --access public
+      - run: npm publish
