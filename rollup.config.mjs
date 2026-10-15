@@ -1,4 +1,3 @@
-/* eslint-env node */
 import babelPlugin from '@rollup/plugin-babel';
 import commonJsPlugin from '@rollup/plugin-commonjs';
 import nodeResolvePlugin from '@rollup/plugin-node-resolve';
